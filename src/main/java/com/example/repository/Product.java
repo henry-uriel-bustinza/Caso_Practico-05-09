@@ -8,6 +8,7 @@ import lombok.Data;
 
 @Entity
 @Data
+// Defino mi clase Product que representará a la tabla de productos, la id que seria la clave primeria y el resto de datos
 public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
